@@ -7,6 +7,7 @@ import '../../data/dummy_data.dart';
 import '../../widgets/common/app_section_card.dart';
 import '../../widgets/common/primary_pill_button.dart';
 import '../../widgets/profile/profile_option_tile.dart';
+import 'settings_screen.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -89,14 +90,24 @@ class ProfileScreen extends StatelessWidget {
                               ],
                             ),
                           ),
-                          Container(
-                            width: 38,
-                            height: 38,
-                            decoration: BoxDecoration(
-                              color: const Color(0x22FFFFFF),
-                              borderRadius: BorderRadius.circular(14),
+                          InkWell(
+                            borderRadius: BorderRadius.circular(14),
+                            onTap: () {
+                              Navigator.of(context).push(
+                                MaterialPageRoute(
+                                  builder: (_) => const SettingsScreen(),
+                                ),
+                              );
+                            },
+                            child: Container(
+                              width: 38,
+                              height: 38,
+                              decoration: BoxDecoration(
+                                color: const Color(0x22FFFFFF),
+                                borderRadius: BorderRadius.circular(14),
+                              ),
+                              child: const Icon(Icons.settings_outlined),
                             ),
-                            child: const Icon(Icons.settings_outlined),
                           ),
                         ],
                       ),

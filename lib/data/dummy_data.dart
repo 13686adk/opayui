@@ -169,3 +169,75 @@ const List<MenuItemData> secondaryProfileItems = [
     icon: Icons.person_add_alt_1_rounded,
   ),
 ];
+
+const List<MenuItemData> profileSettingsGeneralItems = [
+  MenuItemData(
+    title: 'My Profile',
+    subtitle: '',
+    icon: Icons.person_outline_rounded,
+  ),
+  MenuItemData(
+    title: 'Payment Settings',
+    subtitle: '',
+    icon: Icons.lock_outline_rounded,
+  ),
+  MenuItemData(
+    title: 'Login Settings',
+    subtitle: '',
+    icon: Icons.vpn_key_outlined,
+  ),
+  MenuItemData(
+    title: 'Saving Settings',
+    subtitle: '',
+    icon: Icons.savings_rounded,
+  ),
+  MenuItemData(
+    title: 'Homepage Settings',
+    subtitle: '',
+    icon: Icons.home_outlined,
+  ),
+  MenuItemData(
+    title: 'Security Questions',
+    subtitle: '',
+    icon: Icons.help_outline_rounded,
+    badge: 'Not Set',
+  ),
+  MenuItemData(
+    title: 'SMS Alert Settings',
+    subtitle: '',
+    icon: Icons.message_outlined,
+  ),
+  MenuItemData(
+    title: 'Access to Clipboard',
+    subtitle: '',
+    icon: Icons.content_copy_outlined,
+  ),
+  MenuItemData(
+    title: 'Themes',
+    subtitle: '',
+    icon: Icons.palette_outlined,
+  ),
+];
+
+const List<MenuItemData> profileSettingsSupportItems = [
+  MenuItemData(
+    title: 'Security Center',
+    subtitle: '',
+    icon: Icons.shield_rounded,
+  ),
+  MenuItemData(
+    title: 'Feedback and Suggestions',
+    subtitle: '',
+    icon: Icons.feedback_outlined,
+  ),
+  MenuItemData(
+    title: 'Close Account',
+    subtitle: '',
+    icon: Icons.power_settings_new_rounded,
+  ),
+  MenuItemData(
+    title: 'About',
+    subtitle: '',
+    icon: Icons.info_outline_rounded,
+  ),
+];
